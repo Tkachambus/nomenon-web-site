@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Nomenon — Messenger">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#060607"/>
+      <stop offset=".46" stop-color="#160811"/>
+      <stop offset=".67" stop-color="#5a1324"/>
+      <stop offset=".7" stop-color="#070707"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9e2844"/>
+      <stop offset=".55" stop-color="#7b1730"/>
+      <stop offset="1" stop-color="#2a0811"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#d8d4ca" opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="540" r="190" fill="url(#sun)" opacity=".95"/>
+  <circle cx="400" cy="540" r="250" fill="none" stroke="#d8d4ca" stroke-opacity=".18"/>
+  <circle cx="400" cy="540" r="310" fill="none" stroke="#d8d4ca" stroke-opacity=".08"/>
+  <path d="M0 540H800" stroke="#050505" stroke-width="5"/>
+  <rect y="580" width="800" height="220" fill="#040405"/>
+  <g stroke="#d8d4ca" stroke-opacity=".1">
+    <path d="M0 600H800M0 640H800M0 690H800M0 740H800"/>
+  </g>
+  <g stroke="#0a0a0b" stroke-width="3">
+    <path d="M300 350H500M350 400H450"/>
+  </g>
+  <rect width="800" height="800" fill="url(#scan)"/>
+  <text x="52" y="704" fill="#d8d4ca" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="-2">Messenger</text>
+  <text x="56" y="742" fill="#d8d4ca" fill-opacity=".52" font-family="'Courier New', monospace" font-size="15" letter-spacing="4">NOMENON / 2026</text>
+  <text x="748" y="86" fill="#d8d4ca" fill-opacity=".45" font-family="'Courier New', monospace" font-size="16" text-anchor="end" letter-spacing="4">03</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Nomenon — Vreden">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="78%">
+      <stop offset="0" stop-color="#170712"/>
+      <stop offset=".52" stop-color="#0a0808"/>
+      <stop offset="1" stop-color="#040405"/>
+    </radialGradient>
+    <radialGradient id="blood" cx="42%" cy="38%" r="64%">
+      <stop stop-color="#9e2844"/>
+      <stop offset=".5" stop-color="#7b1730"/>
+      <stop offset="1" stop-color="#2f0a16"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#d8d4ca" opacity=".08"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .16"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <path d="M150 710V370C150 180 255 92 400 92C545 92 650 180 650 370V710" fill="none" stroke="#d8d4ca" stroke-opacity=".18"/>
+  <path d="M190 710V380C190 215 278 132 400 132C522 132 610 215 610 380V710" fill="none" stroke="#d8d4ca" stroke-opacity=".09"/>
+  <circle cx="400" cy="390" r="176" fill="none" stroke="#d8d4ca" stroke-opacity=".18"/>
+  <circle cx="400" cy="390" r="130" fill="url(#blood)"/>
+  <circle cx="400" cy="390" r="72" fill="#060607"/>
+  <circle cx="400" cy="390" r="6" fill="#d8d4ca" opacity=".9"/>
+  <path d="M400 150V275M400 505V630M120 390H250M550 390H680" stroke="#d8d4ca" stroke-opacity=".16"/>
+  <rect width="800" height="800" fill="url(#scan)"/>
+  <text x="52" y="704" fill="#d8d4ca" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-2">Vreden</text>
+  <text x="56" y="742" fill="#d8d4ca" fill-opacity=".52" font-family="'Courier New', monospace" font-size="15" letter-spacing="4">NOMENON / 2026</text>
+  <text x="748" y="86" fill="#d8d4ca" fill-opacity=".45" font-family="'Courier New', monospace" font-size="16" text-anchor="end" letter-spacing="4">01</text>
+  <rect width="800" height="800" filter="url(#grain)" opacity=".6"/>
+</svg>
